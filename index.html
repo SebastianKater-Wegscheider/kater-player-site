@@ -18,6 +18,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 4.65Q5 1.8 7.6 3.25L21 10.6Q23.5 12 21 13.4L7.6 20.75Q5 22.2 5 19.35Z"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path stroke-width="2.2" d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="1.7" width="12" height="20.6" rx="3"/><path d="M10.5 4h3m-3 15.8h3"/></symbol>
     <symbol id="pad" viewBox="0 0 24 24"><rect x="3.7" y="1.8" width="16.6" height="20.4" rx="2.4"/><path d="M10 19.5h4"/></symbol>
     <symbol id="mac" viewBox="0 0 24 24"><rect x="3" y="4.3" width="18" height="13" rx="1.5"/><path d="M1 19.6h22"/></symbol>
@@ -31,7 +32,7 @@
       <a class="wordmark" href="#top" aria-label="Kater home"><img src="assets/kater.svg" alt="" width="34" height="34">Kater</a>
       <nav id="nav" aria-label="Main"><a href="#features">Features</a><a href="#devices">Devices</a><a href="#faq">FAQ</a></nav>
       <div class="actions">
-        <a class="status" href="https://github.com/SebastianKater-Wegscheider/Kater" aria-label="View Kater on GitHub">GitHub<span aria-hidden="true">&nbsp;↗</span></a>
+        <button class="status" data-info="release">Availability</button>
         <button class="menu" aria-label="Show navigation" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
       </div>
     </div>
@@ -43,7 +44,10 @@
         <div class="intro">
           <h1 id="headline">Your server.<br><span>Your cinema.</span></h1>
           <p>A native player for your Jellyfin library and live TV on iPhone, iPad, Mac and Apple TV.</p>
-          <button class="primary" data-tour="0"><svg aria-hidden="true"><use href="#play"/></svg>Take the tour</button>
+          <div class="hero-actions">
+            <a class="primary" href="https://github.com/SebastianKater-Wegscheider/Kater">View on GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
+            <button class="tour-link" data-tour="0"><svg aria-hidden="true"><use href="#play"/></svg>Take the tour</button>
+          </div>
         </div>
         <div class="hero-visual">
           <button class="hero-phone" data-tour="0" aria-label="View Kater on iPhone">
@@ -143,7 +147,7 @@
     <img src="assets/kater.svg" width="46" height="46" alt="">
     <h2 id="info-title"></h2>
     <p id="info-body"></p>
-    <button data-tour="0" class="primary"><svg aria-hidden="true"><use href="#play"/></svg>Take the tour</button>
+    <a class="primary" href="https://github.com/SebastianKater-Wegscheider/Kater">View on GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
   </dialog>
 </body>
 </html>

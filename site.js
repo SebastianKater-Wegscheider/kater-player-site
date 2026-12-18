@@ -129,7 +129,7 @@ art.addEventListener("touchend", e => {
 }, {passive:true});
 
 const notes = {
-  release: ["Private alpha", "Kater is in private testing. There’s no public download or TestFlight invitation yet. In the meantime, explore the current app on all four devices."]
+  release: ["Source preview", "Kater’s source code is available on GitHub. You can build the app on a Mac with Xcode. There’s no public TestFlight invitation or App Store download yet."]
 };
 all("[data-info]").forEach(b => b.addEventListener("click", () => {
   const [title, body] = notes[b.dataset.info];

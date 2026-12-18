@@ -33,6 +33,17 @@ h1 span{display:inline-block;background:linear-gradient(115deg,#c9c9cd,#f8f8f9 5
 .primary{border-radius:100px;padding:1rem 1.68rem;background:#f8f8fa;color:#0c0c0e;margin-top:2.2rem;gap:.7rem;font-weight:600;font-size:1.05rem;letter-spacing:-.023em;line-height:1.25;transition:transform .25s,background .25s}
 .primary:hover{transform:scale(1.035);background:white}
 .primary svg{width:18px;height:18px}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.75rem 1.8rem;margin-top:2.2rem}
+.hero-actions .primary{margin:0}
+.tour-link{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;font-weight:500;letter-spacing:-.02em;color:#e3e3e7}
+.tour-link svg{width:1.04em;height:1.04em}
+.tour-link:hover{color:white;text-decoration:underline;text-underline-offset:.24em}
+@media(max-width:900px){
+  .hero-actions{column-gap:1.25rem}
+  .hero-actions .primary{font-size:1rem;padding:.94rem 1.2rem;gap:.5rem}
+}
+@media(max-width:700px){.hero-actions{justify-content:center;margin-top:1.5rem}}
+@media(max-width:375px){.hero-actions{flex-direction:column;row-gap:.3rem}}
 .hero-visual{display:grid;place-items:center;perspective:1600px;position:relative}
 .hero-phone{width:min(24.2vw,34.4svh,365px);min-width:254px;position:relative;transform:rotateY(-13deg) rotateX(5deg) rotateZ(9deg);transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(24px 35px 36px #000b);border-radius:17%/8%}
 .hero-phone:hover{transform:rotateY(-6deg) rotateX(2deg) rotateZ(5deg) scale(1.02)}
@@ -149,7 +160,7 @@ dialog[open]{animation:appear .28s ease-out}
 #info .close{position:absolute;right:18px;top:18px}
 #info h2{margin-top:2rem}
 #info-body{margin-top:1rem;line-height:1.6;text-wrap:pretty;font-size:1.08rem}
-#info .primary{margin:.65rem 0 0;margin-top:1.8rem;font-size:1rem}
+#info .primary{width:fit-content;margin:1.8rem 0 0;font-size:1rem}
 @media(min-width:701px) and (max-width:1050px){
   .feature-layout{grid-template-columns:38% 57%;gap:5%}
   .choice button{padding:1rem 0}
