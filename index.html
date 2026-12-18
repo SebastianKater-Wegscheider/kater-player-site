@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="theme-color" content="#070708">
+  <title>Kater — Jellyfin and live TV for Apple devices</title>
+  <meta name="description" content="Watch your Jellyfin library and live TV on iPhone, iPad, Mac and Apple TV. Explore Kater, a native player for your own media.">
+  <link rel="canonical" href="https://player.kater.cloud/">
+  <link rel="icon" href="assets/kater.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/iphone-home.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M5 4.65Q5 1.8 7.6 3.25L21 10.6Q23.5 12 21 13.4L7.6 20.75Q5 22.2 5 19.35Z"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="1.7" width="12" height="20.6" rx="3"/><path d="M10.5 4h3m-3 15.8h3"/></symbol>
+    <symbol id="pad" viewBox="0 0 24 24"><rect x="3.7" y="1.8" width="16.6" height="20.4" rx="2.4"/><path d="M10 19.5h4"/></symbol>
+    <symbol id="mac" viewBox="0 0 24 24"><rect x="3" y="4.3" width="18" height="13" rx="1.5"/><path d="M1 19.6h22"/></symbol>
+    <symbol id="tv" viewBox="0 0 24 24"><rect x="1.2" y="4" width="21.6" height="14.4" rx="1.6"/><path d="M7.5 21h9"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  </svg>
+  <header id="top">
+    <div class="wrap bar">
+      <a class="wordmark" href="#top" aria-label="Kater home"><img src="assets/kater.svg" alt="" width="34" height="34">Kater</a>
+      <nav id="nav" aria-label="Main"><a href="#features">Features</a><a href="#devices">Devices</a><a href="#faq">FAQ</a></nav>
+      <div class="actions">
+        <button class="status" data-info="release">Private alpha</button>
+        <button class="menu" aria-label="Show navigation" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="silk" aria-hidden="true"></div>
+      <div class="wrap hero-layout">
+        <div class="intro">
+          <h1 id="headline">Your server.<br><span>Your cinema.</span></h1>
+          <p>A native player for your Jellyfin library and live TV on iPhone, iPad, Mac and Apple TV.</p>
+          <button class="primary" data-tour="0"><svg aria-hidden="true"><use href="#play"/></svg>Take the tour</button>
+        </div>
+        <div class="hero-visual">
+          <button class="hero-phone" data-tour="0" aria-label="View Kater on iPhone">
+            <span class="handset"><i></i><i></i><i></i><i></i><span class="glass"><img src="assets/iphone-home.jpg" width="1206" height="2622" alt="Kater on iPhone, ready to resume North Lake at 18:42" fetchpriority="high"></span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="story" id="features" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-top">
+          <span class="eyebrow">Features</span>
+          <h2 id="story-title">Pick up where<br>you left off.</h2>
+        </div>
+        <div class="feature-layout">
+          <div class="feature-copy">
+            <div class="choice selected">
+              <h3><button data-feature="0" aria-expanded="true" aria-controls="feature-0">One library<svg aria-hidden="true"><use href="#plus"/></svg></button></h3>
+              <p id="feature-0">Start an episode on your iPhone and finish it on the big screen. Jellyfin keeps your place, even when you switch devices.</p>
+            </div>
+            <div class="choice">
+              <h3><button data-feature="1" aria-expanded="false" aria-controls="feature-1">Live TV<svg aria-hidden="true"><use href="#plus"/></svg></button></h3>
+              <p id="feature-1" hidden>Bring an M3U playlist or Xtream account. Check what’s on, pin your favorite channels and keep watching when your media server is offline.</p>
+            </div>
+            <div class="choice">
+              <h3><button data-feature="2" aria-expanded="false" aria-controls="feature-2">Offline playback<svg aria-hidden="true"><use href="#plus"/></svg></button></h3>
+              <p id="feature-2" hidden>Heading out? Save the original file from Jellyfin on your iPhone, iPad or Mac when the server allows downloads. Watch it without a connection.</p>
+            </div>
+          </div>
+          <div class="showcase" id="showcase" data-mode="0">
+            <button data-tour="1" aria-label="Enlarge the Apple TV home screen" class="feature-shot active">
+              <img src="assets/apple-tv-home.jpg" alt="Continue Watching on Apple TV" loading="lazy" width="1920" height="1080">
+            </button>
+            <button data-tour="2" aria-label="Enlarge the TV guide" class="feature-shot" hidden>
+              <img src="assets/mac-guide.png" alt="Kater’s program guide on Mac" loading="lazy" width="2240" height="1520">
+            </button>
+            <button data-tour="3" aria-label="Enlarge the iPhone library" class="feature-shot" hidden>
+              <span class="handset"><span class="glass"><img src="assets/iphone-library.jpg" alt="Movies in the iPhone library" loading="lazy" width="1206" height="2622"></span></span>
+            </button>
+            <svg class="zoom" aria-hidden="true"><use href="#expand"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="devices" id="devices" aria-labelledby="device-title">
+      <div class="wrap">
+        <div class="section-top">
+          <span class="eyebrow">Devices</span>
+          <h2 id="device-title">Made for each screen.</h2>
+          <p>From a quick channel change on your phone to movie night in the living room.</p>
+        </div>
+        <div class="device-choices" role="group" aria-label="Choose a device">
+          <button data-device="4" aria-pressed="false"><svg aria-hidden="true"><use href="#phone"/></svg>iPhone</button>
+          <button data-device="5" aria-pressed="false"><svg aria-hidden="true"><use href="#pad"/></svg>iPad</button>
+          <button data-device="6" aria-pressed="true"><svg aria-hidden="true"><use href="#mac"/></svg>Mac</button>
+          <button data-device="7" aria-pressed="false"><svg aria-hidden="true"><use href="#tv"/></svg>Apple TV</button>
+        </div>
+        <div class="stage">
+          <button data-tour="6" id="device-zoom" class="mac" aria-label="Enlarge the Mac screen"><img src="assets/mac-home.png" loading="lazy" width="2240" height="1520" alt="Kater in a Mac window" id="device-picture"></button>
+        </div>
+        <p id="device-text" class="caption" aria-live="polite">Keep your library, search and live TV within reach in the Mac sidebar.</p>
+      </div>
+    </section>
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="section-top">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">Good to know.</h2>
+        </div>
+        <div class="questions">
+          <details><summary>Can I download Kater yet?</summary><p>Kater is in private alpha. There’s no public TestFlight link or App Store download yet. You can <button class="text-btn" data-tour="0">take the tour</button> to see how it works today.</p></details>
+          <details><summary>Does Kater include movies or TV channels?</summary><p>You bring your own media. Connect a Jellyfin server, open your files or add an authorized live TV source. The titles and channels pictured here are fictional examples.</p></details>
+          <details><summary>Do I need a Jellyfin server?</summary><p>You can watch live TV with an M3U playlist or Xtream account on its own. Connect Jellyfin for your personal library, playback history and permitted downloads.</p></details>
+          <details><summary>Which devices are supported?</summary><p>The current build targets iPhone, iPad, Mac and Apple TV running iOS, iPadOS, macOS or tvOS 26 or later.</p></details>
+          <details><summary>What happens to my data?</summary><p>Kater connects directly to the sources you choose. It has no separate Kater account, ads or analytics SDK. Your server receives playback requests and progress. Sharing activity with Trakt is optional.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="wordmark" href="#top"><img src="assets/kater.svg" alt="" width="30" height="30">Kater</a>
+      <span>Jellyfin &amp; live TV for Apple devices</span>
+      <div><button data-info="release">Availability</button><a href="legal.html">Legal notice</a><a href="privacy.html">Privacy</a></div>
+    </div>
+  </footer>
+  <dialog id="tour" aria-labelledby="slide-title">
+    <div class="tour-body">
+      <div class="tour-top"><span id="counter"></span><button aria-label="Close tour" class="close" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button></div>
+      <div class="tour-art"><img id="slide-image" alt=""></div>
+      <div class="tour-copy" aria-live="polite"><h2 id="slide-title"></h2><p id="slide-description"></p></div>
+      <div class="tour-controls"><button id="prev">Previous</button><div class="dots"></div><button id="next">Next</button></div>
+    </div>
+  </dialog>
+  <dialog id="info" aria-labelledby="info-title">
+    <button class="close" aria-label="Close" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+    <img src="assets/kater.svg" width="46" height="46" alt="">
+    <h2 id="info-title"></h2>
+    <p id="info-body"></p>
+    <button data-tour="0" class="primary"><svg aria-hidden="true"><use href="#play"/></svg>Take the tour</button>
+  </dialog>
+</body>
+</html>
