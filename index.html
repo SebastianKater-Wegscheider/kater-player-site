@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="theme-color" content="#070708">
   <title>Kater — Jellyfin and live TV for Apple devices</title>
-  <meta name="description" content="Watch your Jellyfin library and live TV on iPhone, iPad, Mac and Apple TV. Explore Kater, a native player for your own media.">
+  <meta name="description" content="Watch your Jellyfin library and authorized live TV on iPhone, iPad, Mac and Apple TV. Explore Kater, a native player for your own media.">
   <link rel="canonical" href="https://player.kater.cloud/">
   <link rel="icon" href="assets/kater.svg" type="image/svg+xml">
   <link rel="preload" href="assets/iphone-home.jpg" as="image">
@@ -43,7 +43,7 @@
       <div class="wrap hero-layout">
         <div class="intro">
           <h1 id="headline">Your server.<br><span>Your cinema.</span></h1>
-          <p>A native player for your Jellyfin library and live TV on iPhone, iPad, Mac and Apple TV.</p>
+          <p>A native player for your own media and authorized live TV on iPhone, iPad, Mac and Apple TV.</p>
           <div class="hero-actions">
             <a class="primary" href="https://github.com/SebastianKater-Wegscheider/Kater">View on GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
             <button class="tour-link" data-tour="0"><svg aria-hidden="true"><use href="#play"/></svg>Take the tour</button>
@@ -70,11 +70,11 @@
             </div>
             <div class="choice">
               <h3><button data-feature="1" aria-expanded="false" aria-controls="feature-1">Live TV<svg aria-hidden="true"><use href="#plus"/></svg></button></h3>
-              <p id="feature-1" hidden>Bring an M3U playlist or Xtream account. Check what’s on, pin your favorite channels and keep watching when your media server is offline.</p>
+              <p id="feature-1" hidden>Use an M3U playlist or Xtream account from a provider that allows third-party players. Check what’s on, pin your favorite channels and keep watching when your media server is offline.</p>
             </div>
             <div class="choice">
               <h3><button data-feature="2" aria-expanded="false" aria-controls="feature-2">Offline playback<svg aria-hidden="true"><use href="#plus"/></svg></button></h3>
-              <p id="feature-2" hidden>Heading out? Save the original file from Jellyfin on your iPhone, iPad or Mac when the server allows downloads. Watch it without a connection.</p>
+              <p id="feature-2" hidden>Taking a film on a trip? Save a Jellyfin original on iPhone, iPad or Mac if the server allows downloads and you have permission to copy it.</p>
             </div>
           </div>
           <div class="showcase" id="showcase" data-mode="0">
@@ -119,10 +119,11 @@
         </div>
         <div class="questions">
           <details><summary>Can I download Kater yet?</summary><p>You can <a class="text-btn" href="https://github.com/SebastianKater-Wegscheider/Kater">get the source code on GitHub</a> and build Kater on a Mac with Xcode. There’s no public TestFlight link or App Store download yet. You can <button class="text-btn" data-tour="0">take the tour</button> to see how it works today.</p></details>
-          <details><summary>Does Kater include movies or TV channels?</summary><p>You bring your own media. Connect a Jellyfin server, open your files or add an authorized live TV source. The titles and channels pictured here are fictional examples.</p></details>
-          <details><summary>Do I need a Jellyfin server?</summary><p>You can watch live TV with an M3U playlist or Xtream account on its own. Connect Jellyfin for your personal library, playback history and permitted downloads.</p></details>
+          <details><summary>Does Kater include movies or TV channels?</summary><p>Kater supplies no movies, playable TV channels, subscriptions or login details. Connect your own media or a lawful source you may use with this player. The guide and screenshots show fictional examples.</p></details>
+          <details><summary>Do I need a Jellyfin server?</summary><p>An authorized M3U playlist or Xtream account works independently. Connect Jellyfin for your personal library, playback history and permitted downloads.</p></details>
           <details><summary>Which devices are supported?</summary><p>The current build targets iPhone, iPad, Mac and Apple TV running iOS, iPadOS, macOS or tvOS 26 or later.</p></details>
-          <details><summary>What happens to my data?</summary><p>Kater connects directly to the sources you choose. It has no separate Kater account, ads or analytics SDK. Your server receives playback requests and progress. Sharing activity with Trakt is optional.</p></details>
+          <details><summary>What happens to my data?</summary><p>Kater connects directly to the sources you choose. It has no separate Kater account, ads or analytics SDK. Your server receives playback requests and progress. Sharing activity with Trakt is optional. Read about <a class="text-btn" href="app-privacy.html">privacy in the app</a>.</p></details>
+          <details><summary>How can I get help or report a rights issue?</summary><p>Visit <a class="text-btn" href="support.html">support and source code</a> for private contact, licensing and reporting options. Please leave out playlists, credentials and private media.</p></details>
         </div>
       </div>
     </section>
@@ -130,8 +131,8 @@
   <footer>
     <div class="wrap foot">
       <a class="wordmark" href="#top"><img src="assets/kater.svg" alt="" width="30" height="30">Kater</a>
-      <span>Jellyfin &amp; live TV for Apple devices</span>
-      <div><button data-info="release">Availability</button><a href="legal.html">Legal notice</a><a href="privacy.html">Privacy</a></div>
+      <span>Kater uses Trakt but is not endorsed or certified by Trakt.</span>
+      <div><button data-info="release">Availability</button><a href="support.html">Support</a><a href="app-privacy.html">App privacy</a><a href="privacy.html">Site privacy</a><a href="legal.html">Legal notice</a></div>
     </div>
   </footer>
   <dialog id="tour" aria-labelledby="slide-title">

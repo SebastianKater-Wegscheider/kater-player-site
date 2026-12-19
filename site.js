@@ -10,11 +10,11 @@ const slides = [
   ["iphone-home.jpg", "iPhone", "Your next episode is waiting.", "On Home, tap Resume to pick up North Lake at 18:42."],
   ["apple-tv-home.jpg", "Apple TV", "Move to the big screen.", "Open the same Jellyfin library on Apple TV and continue the episode from the sofa."],
   ["mac-guide.png", "Mac", "See what’s on tonight.", "Compare the evening schedule across your channels without jumping between apps."],
-  ["iphone-library.jpg", "iPhone", "Take a film with you.", "Choose a title in your library, then open More and select Download Original when your server allows it."],
+  ["iphone-library.jpg", "iPhone", "Take a film with you.", "For a film you may copy, open More and select Download Original if your Jellyfin server allows it."],
   ["iphone-live.jpg", "iPhone", "Your channels in your pocket.", "Browse channels and see what’s playing before you tune in."],
   ["ipad-live.png", "iPad", "Look beyond your favorites.", "Browse groups beside the channel list and switch between channels on iPad."],
   ["mac-home.png", "Mac", "A window into your library.", "Keep your library, search and live TV within reach in the Mac sidebar."],
-  ["apple-tv-live.jpg", "Apple TV", "Settle in for the match.", "Use the remote to find your favorite channel and check what’s coming up next."]
+  ["apple-tv-live.jpg", "Apple TV", "Find your channel.", "Use the remote to find your favorite channel and check what’s coming up next."]
 ];
 
 function setMenu(open) {

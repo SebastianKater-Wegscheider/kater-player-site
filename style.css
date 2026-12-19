@@ -239,3 +239,9 @@ dialog[open]{animation:appear .28s ease-out}
   .document header,.document footer{display:none}
   .document h2{break-after:avoid}
 }
+
+.foot span{max-width:23rem;line-height:1.45}
+.foot div{column-gap:1.15rem}
+@media(max-width:1050px){.foot{flex-wrap:wrap}.foot span{display:block;max-width:100%}.foot div{flex-basis:100%}}
+.document [lang=de]{scroll-margin-top:2rem}
+.document section[lang=de]{border-top:1px solid var(--line);margin-top:4rem;padding-top:1rem}
