@@ -11,9 +11,9 @@ const slides = [
   ["apple-tv-home.jpg", "Apple TV", "Move to the big screen.", "Open the same Jellyfin library on Apple TV and continue the episode from the sofa."],
   ["mac-guide.png", "Mac", "See what’s on tonight.", "Compare the evening schedule across your channels without jumping between apps."],
   ["iphone-library.jpg", "iPhone", "Take a film with you.", "For a film you may copy, open More and select Download Original if your Jellyfin server allows it."],
-  ["iphone-live.jpg", "iPhone", "Your channels in your pocket.", "Browse channels and see what’s playing before you tune in."],
+  ["iphone-live.jpg", "iPhone", "Your channels in your pocket.", "Check what’s playing before you tune in. Switch back to the previous channel with a tap."],
   ["ipad-live.png", "iPad", "Look beyond your favorites.", "Browse groups beside the channel list and switch between channels on iPad."],
-  ["mac-home.png", "Mac", "A window into your library.", "Keep your library, search and live TV within reach in the Mac sidebar."],
+  ["mac-home.png", "Mac", "A window into your library.", "Use the sidebar to switch between your library, files and live TV."],
   ["apple-tv-live.jpg", "Apple TV", "Find your channel.", "Use the remote to find your favorite channel and check what’s coming up next."]
 ];
 
@@ -129,7 +129,7 @@ art.addEventListener("touchend", e => {
 }, {passive:true});
 
 const notes = {
-  release: ["Source preview", "Kater’s source code is available on GitHub. You can build the app on a Mac with Xcode. There’s no public TestFlight invitation or App Store download yet."]
+  release: ["Source preview", "Build Kater from GitHub on a Mac with Xcode. Features vary by device and build. There’s no public TestFlight invitation or App Store download yet."]
 };
 all("[data-info]").forEach(b => b.addEventListener("click", () => {
   const [title, body] = notes[b.dataset.info];

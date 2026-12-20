@@ -166,7 +166,9 @@ dialog[open]{animation:appear .28s ease-out}
   .choice button{padding:1rem 0}
   .choice p{font-size:1rem}
   .faq-layout h2{font-size:4.7vw}
-  .foot span{display:none}
+  .foot{display:grid;grid-template-columns:auto 1fr}
+  .foot span{grid-row:2;grid-column:span 2}
+  .foot div{justify-content:flex-end}
   .hero-layout{grid-template-columns:55% 45%}
   .hero-visual{margin-left:7%}
 }
