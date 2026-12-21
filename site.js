@@ -129,7 +129,7 @@ art.addEventListener("touchend", e => {
 }, {passive:true});
 
 const notes = {
-  release: ["Source preview", "Build Kater from GitHub on a Mac with Xcode. Features vary by device and build. There’s no public TestFlight invitation or App Store download yet."]
+  release: ["Kater on TestFlight", "We’ve uploaded Kater 0.1.0 (44) for iPhone, iPad, Mac and Apple TV. Public testing isn’t open yet. We’ll post the invitation here after beta review. You can install Apple’s TestFlight app in the meantime."]
 };
 all("[data-info]").forEach(b => b.addEventListener("click", () => {
   const [title, body] = notes[b.dataset.info];

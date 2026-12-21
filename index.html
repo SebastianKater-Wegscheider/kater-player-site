@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="theme-color" content="#070708">
   <title>Kater — Your media, Jellyfin and live TV on Apple devices</title>
-  <meta name="description" content="Explore Kater, a free, open-source player for your files, Jellyfin and authorized live TV on Apple devices. Try Audiobookshelf on iPhone.">
+  <meta name="description" content="Kater is a free, open-source media client for Jellyfin, Audiobookshelf, live TV and your files on iPhone, iPad, Mac and Apple TV. Check TestFlight availability.">
   <link rel="canonical" href="https://player.kater.cloud/">
   <link rel="icon" href="assets/kater.svg" type="image/svg+xml">
   <link rel="preload" href="assets/iphone-home.jpg" as="image">
@@ -32,7 +32,7 @@
       <a class="wordmark" href="#top" aria-label="Kater home"><img src="assets/kater.svg" alt="" width="34" height="34">Kater</a>
       <nav id="nav" aria-label="Main"><a href="#features">Features</a><a href="#devices">Devices</a><a href="#faq">FAQ</a></nav>
       <div class="actions">
-        <button class="status" data-info="release">Availability</button>
+        <button class="status" data-info="release">TestFlight</button>
         <button class="menu" aria-label="Show navigation" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
       </div>
     </div>
@@ -43,7 +43,7 @@
       <div class="wrap hero-layout">
         <div class="intro">
           <h1 id="headline">Your media.<br><span>Four screens.</span></h1>
-          <p>Play your files, browse Jellyfin and watch authorized live TV. Free and open source for iPhone, iPad, Mac and Apple TV.</p>
+          <p>A native media client for Jellyfin, Audiobookshelf, live TV and your files. Free and open source for iPhone, iPad, Mac and Apple TV.</p>
           <div class="hero-actions">
             <a class="primary" href="https://github.com/SebastianKater-Wegscheider/Kater">View on GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
             <button class="tour-link" data-tour="0"><svg aria-hidden="true"><use href="#play"/></svg>Take the tour</button>
@@ -118,10 +118,10 @@
           <h2 id="faq-title">Good to know.</h2>
         </div>
         <div class="questions">
-          <details><summary>Can I download Kater yet?</summary><p>You can <a class="text-btn" href="https://github.com/SebastianKater-Wegscheider/Kater">get the source code on GitHub</a> and build Kater on a Mac with Xcode. There’s no public TestFlight link or App Store download yet. You can <button class="text-btn" data-tour="0">take the tour</button> to see how it works today.</p></details>
+          <details id="testflight" open><summary>Can I join the TestFlight beta?</summary><p>We’ve uploaded Kater 0.1.0 (44) to TestFlight for iPhone, iPad, Mac and Apple TV. Public testing isn’t open yet. We’ll post the invitation here after beta review. You can <a class="text-btn" href="https://apps.apple.com/app/testflight/id899247664">install Apple’s TestFlight app</a> in advance or <a class="text-btn" href="https://github.com/SebastianKater-Wegscheider/Kater">get the source code on GitHub</a> and build Kater on a Mac with Xcode. You can <button class="text-btn" data-tour="0">take the tour</button> to see how it works today.</p></details>
           <details><summary>Does Kater include movies or TV channels?</summary><p>Kater supplies no media, playable channels, subscriptions or login details. Connect your own media or a lawful source you may use with this player. Check permission for offline copies, simultaneous streams and catch-up separately. The guide and screenshots show fictional examples.</p></details>
           <details><summary>Do I need a Jellyfin server?</summary><p>No. Open local files on iPhone, iPad or Mac, or browse read-only network folders over NFSv3 or WebDAV. Some builds also include SMB. Authorized live TV works independently of a media server. Plex and Emby connections are experimental.</p></details>
-          <details><summary>Can I listen to audiobooks?</summary><p>The iPhone source build has an experimental Audiobookshelf connection. Open Sources, choose Audiobookshelf and sign in to your server. Stream a book, jump between chapters or set a sleep timer. Listening requires a connection. Your progress stays separate from your video history.</p></details>
+          <details><summary>Can I listen to audiobooks?</summary><p>Audiobookshelf support is experimental on iPhone, iPad, Mac and Apple TV. Open Sources, choose Audiobookshelf and sign in to your server. Stream a book, jump between chapters or set a sleep timer. Listening requires a connection. Your progress stays separate from your video history.</p></details>
           <details><summary>Which video files can I play?</summary><p>Kater uses Apple’s AVPlayer for compatible media. The hybrid build also includes mpv and FFmpeg for files such as MKV. Playback depends on the tracks, your device and the build. A Jellyfin server can also convert media when needed.</p></details>
           <details><summary>Which devices are supported?</summary><p>The current build targets iPhone, iPad, Mac and Apple TV running iOS, iPadOS, macOS or tvOS 26 or later.</p></details>
           <details><summary>What happens to my data?</summary><p>Kater connects directly to the sources you choose. It has no separate Kater account, ads or analytics SDK. Your server receives requests and progress. You choose whether to identify files with TMDB, share viewing activity with Trakt or show titles on Apple TV’s Home Screen. Read about <a class="text-btn" href="app-privacy.html">privacy in the app</a>.</p></details>
@@ -133,7 +133,7 @@
     <div class="wrap foot">
       <a class="wordmark" href="#top"><img src="assets/kater.svg" alt="" width="30" height="30">Kater</a>
       <span>Your media on Apple devices</span>
-      <div><button data-info="release">Availability</button><a href="support.html">Support</a><a href="app-privacy.html">App privacy</a><a href="privacy.html">Site privacy</a><a href="legal.html">Legal notice</a></div>
+      <div><button data-info="release">TestFlight</button><a href="support.html">Support</a><a href="app-privacy.html">App privacy</a><a href="privacy.html">Site privacy</a><a href="legal.html">Legal notice</a></div>
     </div>
   </footer>
   <dialog id="tour" aria-labelledby="slide-title">
@@ -149,7 +149,7 @@
     <img src="assets/kater.svg" width="46" height="46" alt="">
     <h2 id="info-title"></h2>
     <p id="info-body"></p>
-    <a class="primary" href="https://github.com/SebastianKater-Wegscheider/Kater">View on GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
+    <a class="primary" href="https://apps.apple.com/app/testflight/id899247664">Get TestFlight<svg aria-hidden="true"><use href="#external"/></svg></a>
   </dialog>
 </body>
 </html>
