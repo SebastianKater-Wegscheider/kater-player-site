@@ -3,7 +3,6 @@
 const $ = selector => document.querySelector(selector);
 const all = selector => [...document.querySelectorAll(selector)];
 const tour = $("#tour");
-const info = $("#info");
 const menu = $(".menu");
 
 const slides = [
@@ -102,7 +101,6 @@ function display(i) {
   if (current === 0 && document.activeElement === $("#prev")) $("#next").focus();
 }
 all("[data-tour]").forEach(b => b.addEventListener("click", () => {
-  if (info.open) info.close();
   display(Number(b.dataset.tour));
   tour.showModal();
   tour.scrollTop = 0;
@@ -128,20 +126,9 @@ art.addEventListener("touchend", e => {
   start = null;
 }, {passive:true});
 
-const notes = {
-  release: ["Kater on TestFlight", "We’ve submitted Kater 0.1.0 (44) for beta review on iPhone, iPad, Mac and Apple TV. Public testing isn’t open yet. We’ll post the invitation here after beta review. You can install Apple’s TestFlight app in the meantime."]
-};
-all("[data-info]").forEach(b => b.addEventListener("click", () => {
-  const [title, body] = notes[b.dataset.info];
-  $("#info-title").textContent = title;
-  $("#info-body").textContent = body;
-  info.showModal();
-}));
-for (const modal of [tour,info]) {
-  modal.querySelector(".close").addEventListener("click", () => modal.close());
-  modal.addEventListener("click", e => {
-    if (e.target !== modal) return;
-    const rect = modal.getBoundingClientRect();
-    if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) modal.close();
-  });
-}
+tour.querySelector(".close").addEventListener("click", () => tour.close());
+tour.addEventListener("click", e => {
+  if (e.target !== tour) return;
+  const rect = tour.getBoundingClientRect();
+  if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) tour.close();
+});
